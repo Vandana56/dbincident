@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DB Incident Assistant</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <div class="brand"><span class="logo">⛁</span> DB Incident<br>Assistant</div>
+      <nav id="nav">
+        <a href="#/dashboard" data-r="dashboard"> Dashboard</a>
+        <a href="#/analyze" data-r="analyze">New incident</a>
+        <a href="#/incidents" data-r="incidents">Incidents</a>
+        <a href="#/monitor" data-r="monitor">Live monitor</a>
+        <a href="#/quality" data-r="quality"> Model quality</a>
+        <a href="#/audit" data-r="audit"> Audit log</a>
+      </nav>
+      <label class="small muted" for="actor" style="margin-top:20px">Your name (for the audit log)</label>
+      <input id="actor" placeholder="e.g. asha" maxlength="40">
+    
+    </aside>
+    <main id="view" aria-live="polite"></main>
+  </div>
+  <div id="drawer" class="drawer" hidden></div>
+  <div id="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+  <script src="/static/ops.js"></script>
+</body>
+</html>

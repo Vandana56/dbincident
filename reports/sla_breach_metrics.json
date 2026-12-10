@@ -1,0 +1,32 @@
+{
+  "feature_importance": {
+    "severity_rank": 0.1351921409368515,
+    "status_changes": 0.11355128884315491,
+    "assignee_workload": 0.09664075821638107,
+    "pressure_ratio": 0.0906987264752388,
+    "team_workload": 0.08835355192422867,
+    "hist_p90_resolution_min": 0.08800031244754791,
+    "log_affected_users": 0.08494216203689575,
+    "is_weekend": 0.08307519555091858,
+    "hour_of_day": 0.07610905170440674,
+    "hist_median_resolution_min": 0.07341723144054413,
+    "remaining_sla_min": 0.07001955062150955,
+    "is_prod": 0.0,
+    "elapsed_min": 0.0
+  },
+  "n_train": 408,
+  "n_calib": 136,
+  "n_test": 136,
+  "test_prevalence": 0.11029411764705882,
+  "threshold": 0.5,
+  "test_precision_at_thr": null,
+  "test_recall_at_thr": 0.0,
+  "raw_avg_precision": 0.23683438634432252,
+  "raw_brier": 0.09991949051618576,
+  "raw_log_loss": 0.3742211163043976,
+  "raw_ece": 0.07234127002340936,
+  "calibrated_avg_precision": 0.23683438634432252,
+  "calibrated_brier": 0.09792810867117792,
+  "calibrated_log_loss": 0.34747312027453087,
+  "calibrated_ece": 0.06513922945814969
+}

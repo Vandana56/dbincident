@@ -1,0 +1,162 @@
+[
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 200,
+    "query_set": "same-language (held-out incidents)",
+    "n_queries": 140,
+    "max_seq_tokens": 256,
+    "hit@5": 1.0,
+    "precision@5": 1.0,
+    "mrr": 1.0
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 200,
+    "query_set": "cross-lingual es",
+    "n_queries": 8,
+    "max_seq_tokens": 256,
+    "hit@5": 0.5,
+    "precision@5": 0.5,
+    "mrr": 0.5
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 200,
+    "query_set": "cross-lingual de",
+    "n_queries": 8,
+    "max_seq_tokens": 256,
+    "hit@5": 0.5,
+    "precision@5": 0.5,
+    "mrr": 0.5
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 200,
+    "query_set": "cross-lingual fr",
+    "n_queries": 8,
+    "max_seq_tokens": 256,
+    "hit@5": 0.625,
+    "precision@5": 0.625,
+    "mrr": 0.625
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 800,
+    "query_set": "same-language (held-out incidents)",
+    "n_queries": 140,
+    "max_seq_tokens": 256,
+    "hit@5": 1.0,
+    "precision@5": 1.0,
+    "mrr": 1.0
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 800,
+    "query_set": "cross-lingual es",
+    "n_queries": 8,
+    "max_seq_tokens": 256,
+    "hit@5": 0.5,
+    "precision@5": 0.5,
+    "mrr": 0.5
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 800,
+    "query_set": "cross-lingual de",
+    "n_queries": 8,
+    "max_seq_tokens": 256,
+    "hit@5": 0.5,
+    "precision@5": 0.5,
+    "mrr": 0.5
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunk_size": 800,
+    "query_set": "cross-lingual fr",
+    "n_queries": 8,
+    "max_seq_tokens": 256,
+    "hit@5": 0.625,
+    "precision@5": 0.625,
+    "mrr": 0.625
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 200,
+    "query_set": "same-language (held-out incidents)",
+    "n_queries": 140,
+    "max_seq_tokens": 384,
+    "hit@5": 1.0,
+    "precision@5": 1.0,
+    "mrr": 1.0
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 200,
+    "query_set": "cross-lingual es",
+    "n_queries": 8,
+    "max_seq_tokens": 384,
+    "hit@5": 0.625,
+    "precision@5": 0.625,
+    "mrr": 0.625
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 200,
+    "query_set": "cross-lingual de",
+    "n_queries": 8,
+    "max_seq_tokens": 384,
+    "hit@5": 0.625,
+    "precision@5": 0.625,
+    "mrr": 0.625
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 200,
+    "query_set": "cross-lingual fr",
+    "n_queries": 8,
+    "max_seq_tokens": 384,
+    "hit@5": 0.75,
+    "precision@5": 0.75,
+    "mrr": 0.75
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 800,
+    "query_set": "same-language (held-out incidents)",
+    "n_queries": 140,
+    "max_seq_tokens": 384,
+    "hit@5": 1.0,
+    "precision@5": 1.0,
+    "mrr": 1.0
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 800,
+    "query_set": "cross-lingual es",
+    "n_queries": 8,
+    "max_seq_tokens": 384,
+    "hit@5": 0.625,
+    "precision@5": 0.625,
+    "mrr": 0.625
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 800,
+    "query_set": "cross-lingual de",
+    "n_queries": 8,
+    "max_seq_tokens": 384,
+    "hit@5": 0.625,
+    "precision@5": 0.625,
+    "mrr": 0.625
+  },
+  {
+    "model": "all-mpnet-base-v2",
+    "chunk_size": 800,
+    "query_set": "cross-lingual fr",
+    "n_queries": 8,
+    "max_seq_tokens": 384,
+    "hit@5": 0.75,
+    "precision@5": 0.75,
+    "mrr": 0.75
+  }
+]
